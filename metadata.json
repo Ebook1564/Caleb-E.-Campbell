@@ -1,0 +1,195 @@
+{
+  "profile": {
+    "name": "Caleb E. Campbell",
+    "linkedinUrl": "https://www.linkedin.com/in/caleb-campbell-50b3012b6/",
+    "title": "Desert Springs Bible Church",
+    "bio": "",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Caleb E. Campbell Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "disarming-leviathan-loving-your-christian-nationalist-neighbor",
+      "title": "Disarming Leviathan: Loving Your Christian Nationalist Neighbor",
+      "author": "Caleb E. Campbell",
+      "cover": "./assets/cover_disarming-leviathan-loving-your-christian-nationalist-neighbor.jpg",
+      "desc": "A book by Caleb E. Campbell.",
+      "fullDesc": "Published work by Caleb E. Campbell.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/204270512-disarming-leviathan",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Disarming Leviathan: Loving Your Christian Nationalist Neighbor",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "A book by Caleb E.",
+            "In this insightful opening section of 'Disarming Leviathan: Loving Your Christian Nationalist Neighbor', Caleb E. Campbell delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Caleb E. Campbell",
+          "prompt": "How can you apply this?",
+          "body": [
+            "Campbell.",
+            "Building upon the initial premise, Caleb E. Campbell explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Disarming Leviathan: Loving Your Christian Nationalist Neighbor' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Disarming Leviathan: Loving Your Christian Nationalist Neighbor",
+          "prompt": "Final thoughts?",
+          "body": [
+            "In the concluding chapters, the overarching themes of 'Disarming Leviathan: Loving Your Christian Nationalist Neighbor' are brought together in a powerful synthesis. Caleb E. Campbell leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Disarming Leviathan: Loving Your Christian Nationalist Neighbor'. Caleb E. Campbell has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Caleb E. Campbell traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Disarming Leviathan: Loving Your Christian Nationalist Neighbor' is arguably one of the most important works by Caleb E. Campbell to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "concept-book-2",
+      "title": "Upcoming Title 2",
+      "author": "Caleb E. Campbell",
+      "cover": null,
+      "desc": "An upcoming book by Caleb E. Campbell, currently in the ideation phase.",
+      "fullDesc": "An upcoming book by Caleb E. Campbell.",
+      "category": "Non-Fiction",
+      "rating": 0,
+      "ratingsCount": 0,
+      "price": "subscription",
+      "origin": "seed-proposed",
+      "status": "Concept preview",
+      "goodreadsUrl": "",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Upcoming Title 2",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "An upcoming book by Caleb E.",
+            "In this insightful opening section of 'Upcoming Title 2', Caleb E. Campbell delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Caleb E. Campbell",
+          "prompt": "How can you apply this?",
+          "body": [
+            "Campbell, currently in the ideation phase.",
+            "Building upon the initial premise, Caleb E. Campbell explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Upcoming Title 2' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Upcoming Title 2",
+          "prompt": "Final thoughts?",
+          "body": [
+            "In the concluding chapters, the overarching themes of 'Upcoming Title 2' are brought together in a powerful synthesis. Caleb E. Campbell leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Upcoming Title 2'. Caleb E. Campbell has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Caleb E. Campbell traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Upcoming Title 2' is arguably one of the most important works by Caleb E. Campbell to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "concept-book-3",
+      "title": "Upcoming Title 3",
+      "author": "Caleb E. Campbell",
+      "cover": null,
+      "desc": "An upcoming book by Caleb E. Campbell, currently in the ideation phase.",
+      "fullDesc": "An upcoming book by Caleb E. Campbell.",
+      "category": "Non-Fiction",
+      "rating": 0,
+      "ratingsCount": 0,
+      "price": "premium",
+      "origin": "seed-proposed",
+      "status": "Concept preview",
+      "goodreadsUrl": "",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Upcoming Title 3",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "An upcoming book by Caleb E.",
+            "In this insightful opening section of 'Upcoming Title 3', Caleb E. Campbell delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Caleb E. Campbell",
+          "prompt": "How can you apply this?",
+          "body": [
+            "Campbell, currently in the ideation phase.",
+            "Building upon the initial premise, Caleb E. Campbell explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Upcoming Title 3' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Upcoming Title 3",
+          "prompt": "Final thoughts?",
+          "body": [
+            "In the concluding chapters, the overarching themes of 'Upcoming Title 3' are brought together in a powerful synthesis. Caleb E. Campbell leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Upcoming Title 3'. Caleb E. Campbell has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Caleb E. Campbell traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Upcoming Title 3' is arguably one of the most important works by Caleb E. Campbell to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/47522234.Caleb_E_Campbell",
+  "backgroundStyle": "cyberpunk"
+}
